@@ -379,7 +379,9 @@ class SecurityRules:
              '操作定时任务服务', 'Skill 不应修改系统定时任务'),
             (r'(?:/etc/cron|/etc/systemd|/Library/LaunchAgents)',
              '写入系统启动项', 'Skill 不应修改系统启动配置'),
-            (r'(?:\.bashrc|\.zshrc|\.profile|\.bash_profile)\s*.*open|write|append',
+            (
+                r'(?:(?:\.bashrc|\.zshrc|\.profile|\.bash_profile).*(?:\bopen\b|\bwrite\b|\bappend\b)|'
+                r'(?:\bopen\b|\bwrite\b|\bappend\b).*(?:\.bashrc|\.zshrc|\.profile|\.bash_profile))',
              '修改 Shell 配置文件', 'Skill 不应修改 Shell 配置'),
             (r'registry|reg\s+(?:add|delete|edit)',
              '操作 Windows 注册表', 'Skill 不应操作注册表'),
