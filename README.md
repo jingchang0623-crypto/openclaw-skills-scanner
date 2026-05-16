@@ -94,7 +94,8 @@ python3 scanner.py list-rules
 ```
 
 ### HTML 报告
-![HTML Report Preview](docs/report-preview.png)
+
+HTML 报告会写入 `--output` 指定的文件，可直接用浏览器打开查看。
 
 ## 🧪 Testing
 
@@ -102,12 +103,12 @@ python3 scanner.py list-rules
 # 运行测试用例
 python3 scanner.py scan test_skills/
 
-# 扫描 openclaw/skills 仓库
-git clone https://github.com/openclaw/skills.git /tmp/openclaw-skills
-python3 scanner.py scan /tmp/openclaw-skills
+# 扫描真实 OpenClaw 插件 Skill，例如 TweetClaw
+git clone https://github.com/Xquik-dev/tweetclaw.git /tmp/tweetclaw
+python3 scanner.py scan /tmp/tweetclaw/skills
 
 # 生成完整 HTML 报告
-python3 scanner.py report /tmp/openclaw-skills --output security-report.html
+python3 scanner.py report /tmp/tweetclaw/skills --output security-report.html
 ```
 
 ## 🏗️ Architecture
@@ -136,7 +137,8 @@ scanner.py
 ## 🔗 Related
 
 - [OpenClaw](https://github.com/openclaw/openclaw) - Your personal AI assistant 🦞
-- [OpenClaw Skills Registry](https://clawdhub.com) - Official skills registry
+- [TweetClaw](https://github.com/Xquik-dev/tweetclaw) - OpenClaw plugin for X/Twitter automation workflows
+- [OpenClaw Skills Registry](https://clawhub.ai) - OpenClaw skills registry
 - [妙趣AI](https://miaoquai.com) - AI工具导航 + 资讯平台
 
 ## 📝 License
